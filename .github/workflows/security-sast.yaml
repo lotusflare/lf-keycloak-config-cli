@@ -1,3 +1,4 @@
+---
 name: security-sast
 
 # Weekly + manual. detect-secrets + Semgrep (app/code repos).
